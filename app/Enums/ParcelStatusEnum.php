@@ -1,0 +1,17 @@
+<?php declare(strict_types=1);
+
+namespace App\Enums;
+
+use BenSampo\Enum\Enum;
+
+/**
+ * @method static static PENDING()
+ * @method static static MATCHED()
+ * @method static static DELIVERED()
+ */
+final class ParcelStatusEnum extends Enum
+{
+    const PENDING = 'PENDING';
+    const MATCHED = 'MATCHED';
+    const DELIVERED = 'DELIVERED';
+}
